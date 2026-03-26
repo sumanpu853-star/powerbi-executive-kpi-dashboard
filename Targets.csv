@@ -1,0 +1,601 @@
+DateMonth,Region,Department,SalesTarget,ProfitTarget
+2023-01-01,North America,Electronics,62852,27410
+2023-01-01,North America,Apparel,105101,31023
+2023-01-01,North America,Home,149407,29067
+2023-01-01,North America,Services,54944,16964
+2023-01-01,North America,Food,58587,21131
+2023-01-01,Europe,Electronics,95444,21523
+2023-01-01,Europe,Apparel,80007,33761
+2023-01-01,Europe,Home,92494,41028
+2023-01-01,Europe,Services,60466,30828
+2023-01-01,Europe,Food,142272,36899
+2023-01-01,Asia Pacific,Electronics,118969,39397
+2023-01-01,Asia Pacific,Apparel,133989,22672
+2023-01-01,Asia Pacific,Home,120676,23999
+2023-01-01,Asia Pacific,Services,129314,27863
+2023-01-01,Asia Pacific,Food,65108,25350
+2023-01-01,Latin America,Electronics,77511,44471
+2023-01-01,Latin America,Apparel,92972,47454
+2023-01-01,Latin America,Home,118766,34718
+2023-01-01,Latin America,Services,84617,14020
+2023-01-01,Latin America,Food,91004,26834
+2023-01-01,Middle East,Electronics,51259,19195
+2023-01-01,Middle East,Apparel,54777,39989
+2023-01-01,Middle East,Home,77927,28380
+2023-01-01,Middle East,Services,78250,47656
+2023-01-01,Middle East,Food,110997,33520
+2023-02-01,North America,Electronics,61224,27878
+2023-02-01,North America,Apparel,141184,22304
+2023-02-01,North America,Home,111588,11578
+2023-02-01,North America,Services,100387,36315
+2023-02-01,North America,Food,128540,33377
+2023-02-01,Europe,Electronics,77541,41806
+2023-02-01,Europe,Apparel,67943,17888
+2023-02-01,Europe,Home,108854,14575
+2023-02-01,Europe,Services,53856,36287
+2023-02-01,Europe,Food,119675,34216
+2023-02-01,Asia Pacific,Electronics,86295,23162
+2023-02-01,Asia Pacific,Apparel,55819,46636
+2023-02-01,Asia Pacific,Home,145243,25230
+2023-02-01,Asia Pacific,Services,90072,38220
+2023-02-01,Asia Pacific,Food,107246,36736
+2023-02-01,Latin America,Electronics,96895,32123
+2023-02-01,Latin America,Apparel,59693,43582
+2023-02-01,Latin America,Home,123120,23378
+2023-02-01,Latin America,Services,103217,24655
+2023-02-01,Latin America,Food,114121,21517
+2023-02-01,Middle East,Electronics,51323,34580
+2023-02-01,Middle East,Apparel,98989,38093
+2023-02-01,Middle East,Home,124986,12034
+2023-02-01,Middle East,Services,72974,15966
+2023-02-01,Middle East,Food,80717,11705
+2023-03-01,North America,Electronics,78517,13758
+2023-03-01,North America,Apparel,134763,44964
+2023-03-01,North America,Home,82027,12133
+2023-03-01,North America,Services,52578,43581
+2023-03-01,North America,Food,56551,44395
+2023-03-01,Europe,Electronics,114684,46360
+2023-03-01,Europe,Apparel,118116,13932
+2023-03-01,Europe,Home,124023,17113
+2023-03-01,Europe,Services,86019,27538
+2023-03-01,Europe,Food,144092,47895
+2023-03-01,Asia Pacific,Electronics,50887,29656
+2023-03-01,Asia Pacific,Apparel,68816,46365
+2023-03-01,Asia Pacific,Home,74395,15525
+2023-03-01,Asia Pacific,Services,110579,40718
+2023-03-01,Asia Pacific,Food,136538,35410
+2023-03-01,Latin America,Electronics,119016,30990
+2023-03-01,Latin America,Apparel,147113,29056
+2023-03-01,Latin America,Home,119568,32377
+2023-03-01,Latin America,Services,105155,36277
+2023-03-01,Latin America,Food,57425,40773
+2023-03-01,Middle East,Electronics,128428,30230
+2023-03-01,Middle East,Apparel,135936,26679
+2023-03-01,Middle East,Home,90492,26309
+2023-03-01,Middle East,Services,110092,14483
+2023-03-01,Middle East,Food,81850,24113
+2023-04-01,North America,Electronics,149800,27951
+2023-04-01,North America,Apparel,72417,41911
+2023-04-01,North America,Home,71834,11975
+2023-04-01,North America,Services,54132,17398
+2023-04-01,North America,Food,54278,17925
+2023-04-01,Europe,Electronics,63833,14165
+2023-04-01,Europe,Apparel,107580,26847
+2023-04-01,Europe,Home,148008,43697
+2023-04-01,Europe,Services,101038,17918
+2023-04-01,Europe,Food,119447,32928
+2023-04-01,Asia Pacific,Electronics,96970,14412
+2023-04-01,Asia Pacific,Apparel,83485,16365
+2023-04-01,Asia Pacific,Home,67041,11212
+2023-04-01,Asia Pacific,Services,143933,16435
+2023-04-01,Asia Pacific,Food,144164,10757
+2023-04-01,Latin America,Electronics,89670,15536
+2023-04-01,Latin America,Apparel,64271,40757
+2023-04-01,Latin America,Home,121108,35806
+2023-04-01,Latin America,Services,143085,37834
+2023-04-01,Latin America,Food,104631,36588
+2023-04-01,Middle East,Electronics,94635,15125
+2023-04-01,Middle East,Apparel,98260,47861
+2023-04-01,Middle East,Home,137512,40299
+2023-04-01,Middle East,Services,64848,41501
+2023-04-01,Middle East,Food,50082,17966
+2023-05-01,North America,Electronics,70146,41054
+2023-05-01,North America,Apparel,67042,32629
+2023-05-01,North America,Home,63599,21064
+2023-05-01,North America,Services,104302,33524
+2023-05-01,North America,Food,97257,24895
+2023-05-01,Europe,Electronics,80586,40248
+2023-05-01,Europe,Apparel,61416,39614
+2023-05-01,Europe,Home,124421,14327
+2023-05-01,Europe,Services,69640,36428
+2023-05-01,Europe,Food,79059,20871
+2023-05-01,Asia Pacific,Electronics,50863,35625
+2023-05-01,Asia Pacific,Apparel,113427,17361
+2023-05-01,Asia Pacific,Home,98146,39208
+2023-05-01,Asia Pacific,Services,120342,15383
+2023-05-01,Asia Pacific,Food,96594,19686
+2023-05-01,Latin America,Electronics,97342,45104
+2023-05-01,Latin America,Apparel,132287,26795
+2023-05-01,Latin America,Home,102245,26737
+2023-05-01,Latin America,Services,108909,41139
+2023-05-01,Latin America,Food,133258,26712
+2023-05-01,Middle East,Electronics,92453,33400
+2023-05-01,Middle East,Apparel,61021,11486
+2023-05-01,Middle East,Home,57607,42740
+2023-05-01,Middle East,Services,70119,27121
+2023-05-01,Middle East,Food,120903,13888
+2023-06-01,North America,Electronics,89660,47611
+2023-06-01,North America,Apparel,141906,35878
+2023-06-01,North America,Home,89059,12668
+2023-06-01,North America,Services,54238,14166
+2023-06-01,North America,Food,129776,41030
+2023-06-01,Europe,Electronics,50637,30946
+2023-06-01,Europe,Apparel,52641,21138
+2023-06-01,Europe,Home,58962,41075
+2023-06-01,Europe,Services,79839,15802
+2023-06-01,Europe,Food,57638,46478
+2023-06-01,Asia Pacific,Electronics,141765,29621
+2023-06-01,Asia Pacific,Apparel,72900,15989
+2023-06-01,Asia Pacific,Home,56507,15165
+2023-06-01,Asia Pacific,Services,97572,13706
+2023-06-01,Asia Pacific,Food,81965,40611
+2023-06-01,Latin America,Electronics,119650,12317
+2023-06-01,Latin America,Apparel,143914,24323
+2023-06-01,Latin America,Home,93871,35244
+2023-06-01,Latin America,Services,130286,13814
+2023-06-01,Latin America,Food,112765,30403
+2023-06-01,Middle East,Electronics,87483,49414
+2023-06-01,Middle East,Apparel,143969,20091
+2023-06-01,Middle East,Home,105991,39673
+2023-06-01,Middle East,Services,134151,18632
+2023-06-01,Middle East,Food,66964,43143
+2023-07-01,North America,Electronics,138001,48345
+2023-07-01,North America,Apparel,53801,25447
+2023-07-01,North America,Home,56489,36383
+2023-07-01,North America,Services,83496,40565
+2023-07-01,North America,Food,93397,14275
+2023-07-01,Europe,Electronics,105932,45191
+2023-07-01,Europe,Apparel,105478,49401
+2023-07-01,Europe,Home,52247,37319
+2023-07-01,Europe,Services,105774,21048
+2023-07-01,Europe,Food,76335,15574
+2023-07-01,Asia Pacific,Electronics,145199,48761
+2023-07-01,Asia Pacific,Apparel,137479,11912
+2023-07-01,Asia Pacific,Home,143784,41218
+2023-07-01,Asia Pacific,Services,125422,47299
+2023-07-01,Asia Pacific,Food,88465,42813
+2023-07-01,Latin America,Electronics,89787,48659
+2023-07-01,Latin America,Apparel,117477,32444
+2023-07-01,Latin America,Home,78915,40968
+2023-07-01,Latin America,Services,100096,34158
+2023-07-01,Latin America,Food,141497,38630
+2023-07-01,Middle East,Electronics,53919,36312
+2023-07-01,Middle East,Apparel,142978,48826
+2023-07-01,Middle East,Home,64981,46606
+2023-07-01,Middle East,Services,61011,25819
+2023-07-01,Middle East,Food,110567,31943
+2023-08-01,North America,Electronics,123967,46022
+2023-08-01,North America,Apparel,146565,49170
+2023-08-01,North America,Home,139547,22061
+2023-08-01,North America,Services,119928,42105
+2023-08-01,North America,Food,109574,19621
+2023-08-01,Europe,Electronics,124254,32235
+2023-08-01,Europe,Apparel,84576,18175
+2023-08-01,Europe,Home,124776,30778
+2023-08-01,Europe,Services,81935,47436
+2023-08-01,Europe,Food,92114,32264
+2023-08-01,Asia Pacific,Electronics,99827,21230
+2023-08-01,Asia Pacific,Apparel,117775,35627
+2023-08-01,Asia Pacific,Home,145611,26812
+2023-08-01,Asia Pacific,Services,68515,35073
+2023-08-01,Asia Pacific,Food,93244,24484
+2023-08-01,Latin America,Electronics,53866,10850
+2023-08-01,Latin America,Apparel,75634,44912
+2023-08-01,Latin America,Home,107187,16550
+2023-08-01,Latin America,Services,139023,20764
+2023-08-01,Latin America,Food,76357,39597
+2023-08-01,Middle East,Electronics,148249,34979
+2023-08-01,Middle East,Apparel,79445,15342
+2023-08-01,Middle East,Home,124130,41170
+2023-08-01,Middle East,Services,148487,38215
+2023-08-01,Middle East,Food,65745,11516
+2023-09-01,North America,Electronics,106614,46924
+2023-09-01,North America,Apparel,120621,13693
+2023-09-01,North America,Home,127969,36125
+2023-09-01,North America,Services,62470,22946
+2023-09-01,North America,Food,50995,12856
+2023-09-01,Europe,Electronics,113123,49841
+2023-09-01,Europe,Apparel,91852,16179
+2023-09-01,Europe,Home,77412,35640
+2023-09-01,Europe,Services,77006,34744
+2023-09-01,Europe,Food,148474,43506
+2023-09-01,Asia Pacific,Electronics,130469,27701
+2023-09-01,Asia Pacific,Apparel,149591,16081
+2023-09-01,Asia Pacific,Home,95203,14036
+2023-09-01,Asia Pacific,Services,120072,39033
+2023-09-01,Asia Pacific,Food,93229,30587
+2023-09-01,Latin America,Electronics,120870,34308
+2023-09-01,Latin America,Apparel,69585,42681
+2023-09-01,Latin America,Home,58767,38082
+2023-09-01,Latin America,Services,55481,16720
+2023-09-01,Latin America,Food,90422,13648
+2023-09-01,Middle East,Electronics,129221,41611
+2023-09-01,Middle East,Apparel,134661,33536
+2023-09-01,Middle East,Home,55227,24758
+2023-09-01,Middle East,Services,121047,38270
+2023-09-01,Middle East,Food,134217,37440
+2023-10-01,North America,Electronics,94504,36275
+2023-10-01,North America,Apparel,69718,28446
+2023-10-01,North America,Home,64676,35240
+2023-10-01,North America,Services,149768,22837
+2023-10-01,North America,Food,125812,46473
+2023-10-01,Europe,Electronics,64095,16912
+2023-10-01,Europe,Apparel,112638,10435
+2023-10-01,Europe,Home,93300,14396
+2023-10-01,Europe,Services,66013,28081
+2023-10-01,Europe,Food,74478,17122
+2023-10-01,Asia Pacific,Electronics,62203,19238
+2023-10-01,Asia Pacific,Apparel,109741,44186
+2023-10-01,Asia Pacific,Home,64768,21213
+2023-10-01,Asia Pacific,Services,102200,49928
+2023-10-01,Asia Pacific,Food,123756,37730
+2023-10-01,Latin America,Electronics,123179,21698
+2023-10-01,Latin America,Apparel,99792,21396
+2023-10-01,Latin America,Home,95170,33585
+2023-10-01,Latin America,Services,79773,49186
+2023-10-01,Latin America,Food,122023,14775
+2023-10-01,Middle East,Electronics,111520,11985
+2023-10-01,Middle East,Apparel,120352,22223
+2023-10-01,Middle East,Home,103319,28413
+2023-10-01,Middle East,Services,57205,35049
+2023-10-01,Middle East,Food,137036,42938
+2023-11-01,North America,Electronics,109431,46012
+2023-11-01,North America,Apparel,134391,25558
+2023-11-01,North America,Home,106183,48743
+2023-11-01,North America,Services,133165,17769
+2023-11-01,North America,Food,58989,23739
+2023-11-01,Europe,Electronics,71951,22932
+2023-11-01,Europe,Apparel,146687,43089
+2023-11-01,Europe,Home,106471,18515
+2023-11-01,Europe,Services,72939,15338
+2023-11-01,Europe,Food,101819,18836
+2023-11-01,Asia Pacific,Electronics,53844,19903
+2023-11-01,Asia Pacific,Apparel,93640,18494
+2023-11-01,Asia Pacific,Home,86029,24234
+2023-11-01,Asia Pacific,Services,112211,30144
+2023-11-01,Asia Pacific,Food,73386,10335
+2023-11-01,Latin America,Electronics,133798,37867
+2023-11-01,Latin America,Apparel,84620,14755
+2023-11-01,Latin America,Home,88006,17788
+2023-11-01,Latin America,Services,79575,28513
+2023-11-01,Latin America,Food,120668,36532
+2023-11-01,Middle East,Electronics,68909,28730
+2023-11-01,Middle East,Apparel,50749,20935
+2023-11-01,Middle East,Home,66049,12915
+2023-11-01,Middle East,Services,147042,15956
+2023-11-01,Middle East,Food,111409,29728
+2023-12-01,North America,Electronics,57579,18227
+2023-12-01,North America,Apparel,128245,29933
+2023-12-01,North America,Home,137541,27817
+2023-12-01,North America,Services,79134,10080
+2023-12-01,North America,Food,92462,31889
+2023-12-01,Europe,Electronics,128243,29326
+2023-12-01,Europe,Apparel,140906,34759
+2023-12-01,Europe,Home,75747,44810
+2023-12-01,Europe,Services,100439,39511
+2023-12-01,Europe,Food,86328,17793
+2023-12-01,Asia Pacific,Electronics,125610,14710
+2023-12-01,Asia Pacific,Apparel,90541,26700
+2023-12-01,Asia Pacific,Home,69347,43859
+2023-12-01,Asia Pacific,Services,142956,31983
+2023-12-01,Asia Pacific,Food,132596,43892
+2023-12-01,Latin America,Electronics,126018,43881
+2023-12-01,Latin America,Apparel,117508,21140
+2023-12-01,Latin America,Home,123303,30606
+2023-12-01,Latin America,Services,87482,17661
+2023-12-01,Latin America,Food,57143,42164
+2023-12-01,Middle East,Electronics,139229,22164
+2023-12-01,Middle East,Apparel,97356,17381
+2023-12-01,Middle East,Home,81018,10683
+2023-12-01,Middle East,Services,84743,10303
+2023-12-01,Middle East,Food,62189,46772
+2024-01-01,North America,Electronics,124988,17397
+2024-01-01,North America,Apparel,100182,15826
+2024-01-01,North America,Home,103503,19386
+2024-01-01,North America,Services,94319,18425
+2024-01-01,North America,Food,61112,44486
+2024-01-01,Europe,Electronics,116028,21474
+2024-01-01,Europe,Apparel,123565,15886
+2024-01-01,Europe,Home,64412,18456
+2024-01-01,Europe,Services,110919,39415
+2024-01-01,Europe,Food,68056,30031
+2024-01-01,Asia Pacific,Electronics,72772,24780
+2024-01-01,Asia Pacific,Apparel,145464,18645
+2024-01-01,Asia Pacific,Home,74924,37338
+2024-01-01,Asia Pacific,Services,95741,25483
+2024-01-01,Asia Pacific,Food,66965,45430
+2024-01-01,Latin America,Electronics,137272,41807
+2024-01-01,Latin America,Apparel,65966,14258
+2024-01-01,Latin America,Home,56923,36927
+2024-01-01,Latin America,Services,75605,44092
+2024-01-01,Latin America,Food,82868,26799
+2024-01-01,Middle East,Electronics,136979,19575
+2024-01-01,Middle East,Apparel,96210,25230
+2024-01-01,Middle East,Home,149347,28130
+2024-01-01,Middle East,Services,146550,30875
+2024-01-01,Middle East,Food,112908,24627
+2024-02-01,North America,Electronics,74041,14443
+2024-02-01,North America,Apparel,59480,14170
+2024-02-01,North America,Home,138129,42805
+2024-02-01,North America,Services,91725,14806
+2024-02-01,North America,Food,87611,37467
+2024-02-01,Europe,Electronics,148419,26662
+2024-02-01,Europe,Apparel,99605,31087
+2024-02-01,Europe,Home,96128,30848
+2024-02-01,Europe,Services,144577,16042
+2024-02-01,Europe,Food,120602,42962
+2024-02-01,Asia Pacific,Electronics,116864,16393
+2024-02-01,Asia Pacific,Apparel,109323,23761
+2024-02-01,Asia Pacific,Home,64182,24394
+2024-02-01,Asia Pacific,Services,106540,23883
+2024-02-01,Asia Pacific,Food,67941,32360
+2024-02-01,Latin America,Electronics,106681,41661
+2024-02-01,Latin America,Apparel,114048,18720
+2024-02-01,Latin America,Home,124225,49550
+2024-02-01,Latin America,Services,122682,44578
+2024-02-01,Latin America,Food,57914,29229
+2024-02-01,Middle East,Electronics,101277,17341
+2024-02-01,Middle East,Apparel,115129,43087
+2024-02-01,Middle East,Home,65391,34470
+2024-02-01,Middle East,Services,79285,39301
+2024-02-01,Middle East,Food,86106,40117
+2024-03-01,North America,Electronics,107588,49502
+2024-03-01,North America,Apparel,116405,16784
+2024-03-01,North America,Home,147768,30493
+2024-03-01,North America,Services,57042,49197
+2024-03-01,North America,Food,116221,25757
+2024-03-01,Europe,Electronics,101126,19576
+2024-03-01,Europe,Apparel,136058,35486
+2024-03-01,Europe,Home,147067,47883
+2024-03-01,Europe,Services,81340,33793
+2024-03-01,Europe,Food,110470,26950
+2024-03-01,Asia Pacific,Electronics,78493,19657
+2024-03-01,Asia Pacific,Apparel,127930,45233
+2024-03-01,Asia Pacific,Home,81039,14348
+2024-03-01,Asia Pacific,Services,53926,33943
+2024-03-01,Asia Pacific,Food,143252,21705
+2024-03-01,Latin America,Electronics,119546,11400
+2024-03-01,Latin America,Apparel,141680,40227
+2024-03-01,Latin America,Home,132660,27086
+2024-03-01,Latin America,Services,56255,47156
+2024-03-01,Latin America,Food,91915,35449
+2024-03-01,Middle East,Electronics,142520,42765
+2024-03-01,Middle East,Apparel,122663,44588
+2024-03-01,Middle East,Home,74290,41699
+2024-03-01,Middle East,Services,67763,34422
+2024-03-01,Middle East,Food,54347,35607
+2024-04-01,North America,Electronics,79257,27727
+2024-04-01,North America,Apparel,71654,26988
+2024-04-01,North America,Home,72903,20847
+2024-04-01,North America,Services,138503,10591
+2024-04-01,North America,Food,74422,30338
+2024-04-01,Europe,Electronics,140123,49547
+2024-04-01,Europe,Apparel,148425,39096
+2024-04-01,Europe,Home,117812,37220
+2024-04-01,Europe,Services,111417,49844
+2024-04-01,Europe,Food,149181,43553
+2024-04-01,Asia Pacific,Electronics,133996,10100
+2024-04-01,Asia Pacific,Apparel,58567,18837
+2024-04-01,Asia Pacific,Home,115427,13382
+2024-04-01,Asia Pacific,Services,110855,32344
+2024-04-01,Asia Pacific,Food,110872,23911
+2024-04-01,Latin America,Electronics,101175,17292
+2024-04-01,Latin America,Apparel,79142,36528
+2024-04-01,Latin America,Home,67429,28481
+2024-04-01,Latin America,Services,103973,30250
+2024-04-01,Latin America,Food,143743,32593
+2024-04-01,Middle East,Electronics,76590,45117
+2024-04-01,Middle East,Apparel,77974,26767
+2024-04-01,Middle East,Home,98906,40446
+2024-04-01,Middle East,Services,52585,27086
+2024-04-01,Middle East,Food,52096,43086
+2024-05-01,North America,Electronics,90980,14104
+2024-05-01,North America,Apparel,100612,42627
+2024-05-01,North America,Home,77122,13126
+2024-05-01,North America,Services,78968,49680
+2024-05-01,North America,Food,82606,33231
+2024-05-01,Europe,Electronics,73428,48116
+2024-05-01,Europe,Apparel,51270,43049
+2024-05-01,Europe,Home,77392,22544
+2024-05-01,Europe,Services,137132,40933
+2024-05-01,Europe,Food,51829,26338
+2024-05-01,Asia Pacific,Electronics,86507,16276
+2024-05-01,Asia Pacific,Apparel,102116,32000
+2024-05-01,Asia Pacific,Home,90531,25237
+2024-05-01,Asia Pacific,Services,66284,45575
+2024-05-01,Asia Pacific,Food,52919,21196
+2024-05-01,Latin America,Electronics,100722,36872
+2024-05-01,Latin America,Apparel,80538,15756
+2024-05-01,Latin America,Home,56707,36912
+2024-05-01,Latin America,Services,142568,33260
+2024-05-01,Latin America,Food,128132,34636
+2024-05-01,Middle East,Electronics,69959,28958
+2024-05-01,Middle East,Apparel,118918,13764
+2024-05-01,Middle East,Home,93207,25150
+2024-05-01,Middle East,Services,53424,24271
+2024-05-01,Middle East,Food,126531,23582
+2024-06-01,North America,Electronics,128868,10197
+2024-06-01,North America,Apparel,118224,17098
+2024-06-01,North America,Home,72513,19062
+2024-06-01,North America,Services,116045,22225
+2024-06-01,North America,Food,142568,38967
+2024-06-01,Europe,Electronics,106249,28272
+2024-06-01,Europe,Apparel,81346,45018
+2024-06-01,Europe,Home,87439,15010
+2024-06-01,Europe,Services,50984,43563
+2024-06-01,Europe,Food,116383,32101
+2024-06-01,Asia Pacific,Electronics,69377,17627
+2024-06-01,Asia Pacific,Apparel,87225,47339
+2024-06-01,Asia Pacific,Home,62591,36808
+2024-06-01,Asia Pacific,Services,142424,19629
+2024-06-01,Asia Pacific,Food,107745,36796
+2024-06-01,Latin America,Electronics,69538,35482
+2024-06-01,Latin America,Apparel,136361,11095
+2024-06-01,Latin America,Home,94482,44574
+2024-06-01,Latin America,Services,97911,18399
+2024-06-01,Latin America,Food,125093,15501
+2024-06-01,Middle East,Electronics,79660,20255
+2024-06-01,Middle East,Apparel,106333,34821
+2024-06-01,Middle East,Home,112509,34452
+2024-06-01,Middle East,Services,101754,25761
+2024-06-01,Middle East,Food,71551,24015
+2024-07-01,North America,Electronics,135401,27861
+2024-07-01,North America,Apparel,138205,12497
+2024-07-01,North America,Home,112652,15850
+2024-07-01,North America,Services,117323,41542
+2024-07-01,North America,Food,144323,45329
+2024-07-01,Europe,Electronics,134866,38684
+2024-07-01,Europe,Apparel,109668,26288
+2024-07-01,Europe,Home,149219,35468
+2024-07-01,Europe,Services,72755,17313
+2024-07-01,Europe,Food,126524,38965
+2024-07-01,Asia Pacific,Electronics,69199,31669
+2024-07-01,Asia Pacific,Apparel,96222,47361
+2024-07-01,Asia Pacific,Home,50976,27133
+2024-07-01,Asia Pacific,Services,119091,31183
+2024-07-01,Asia Pacific,Food,69399,21818
+2024-07-01,Latin America,Electronics,91228,40928
+2024-07-01,Latin America,Apparel,118564,35587
+2024-07-01,Latin America,Home,120775,27632
+2024-07-01,Latin America,Services,126935,37547
+2024-07-01,Latin America,Food,108066,44173
+2024-07-01,Middle East,Electronics,138074,25369
+2024-07-01,Middle East,Apparel,66698,44880
+2024-07-01,Middle East,Home,104148,41635
+2024-07-01,Middle East,Services,115115,39316
+2024-07-01,Middle East,Food,82367,46438
+2024-08-01,North America,Electronics,107200,28293
+2024-08-01,North America,Apparel,62288,14463
+2024-08-01,North America,Home,122310,45191
+2024-08-01,North America,Services,82509,21454
+2024-08-01,North America,Food,95855,41347
+2024-08-01,Europe,Electronics,69654,35829
+2024-08-01,Europe,Apparel,110641,44221
+2024-08-01,Europe,Home,148499,18981
+2024-08-01,Europe,Services,61259,46321
+2024-08-01,Europe,Food,91772,40380
+2024-08-01,Asia Pacific,Electronics,85348,36107
+2024-08-01,Asia Pacific,Apparel,74549,43172
+2024-08-01,Asia Pacific,Home,142859,18144
+2024-08-01,Asia Pacific,Services,69228,12336
+2024-08-01,Asia Pacific,Food,90614,24013
+2024-08-01,Latin America,Electronics,115625,31446
+2024-08-01,Latin America,Apparel,79996,40137
+2024-08-01,Latin America,Home,143685,19809
+2024-08-01,Latin America,Services,80080,19717
+2024-08-01,Latin America,Food,129096,36271
+2024-08-01,Middle East,Electronics,78266,46809
+2024-08-01,Middle East,Apparel,82688,35328
+2024-08-01,Middle East,Home,50715,25163
+2024-08-01,Middle East,Services,68825,34523
+2024-08-01,Middle East,Food,88036,34444
+2024-09-01,North America,Electronics,141763,33780
+2024-09-01,North America,Apparel,66033,21952
+2024-09-01,North America,Home,69285,29976
+2024-09-01,North America,Services,74758,39610
+2024-09-01,North America,Food,138585,49600
+2024-09-01,Europe,Electronics,92582,42851
+2024-09-01,Europe,Apparel,114908,26469
+2024-09-01,Europe,Home,59934,19132
+2024-09-01,Europe,Services,67420,27784
+2024-09-01,Europe,Food,86248,48517
+2024-09-01,Asia Pacific,Electronics,105310,10724
+2024-09-01,Asia Pacific,Apparel,82955,32761
+2024-09-01,Asia Pacific,Home,113348,40471
+2024-09-01,Asia Pacific,Services,103982,49369
+2024-09-01,Asia Pacific,Food,85540,47380
+2024-09-01,Latin America,Electronics,102852,29323
+2024-09-01,Latin America,Apparel,116674,17211
+2024-09-01,Latin America,Home,107547,34024
+2024-09-01,Latin America,Services,97003,42148
+2024-09-01,Latin America,Food,74936,42981
+2024-09-01,Middle East,Electronics,133768,10605
+2024-09-01,Middle East,Apparel,65424,26749
+2024-09-01,Middle East,Home,133148,43666
+2024-09-01,Middle East,Services,78858,37640
+2024-09-01,Middle East,Food,71764,26473
+2024-10-01,North America,Electronics,100140,12440
+2024-10-01,North America,Apparel,63461,15563
+2024-10-01,North America,Home,61403,26676
+2024-10-01,North America,Services,76065,21361
+2024-10-01,North America,Food,136185,15429
+2024-10-01,Europe,Electronics,108793,19282
+2024-10-01,Europe,Apparel,105351,21821
+2024-10-01,Europe,Home,101767,18342
+2024-10-01,Europe,Services,64653,15434
+2024-10-01,Europe,Food,116519,11819
+2024-10-01,Asia Pacific,Electronics,132896,16460
+2024-10-01,Asia Pacific,Apparel,63916,28955
+2024-10-01,Asia Pacific,Home,59378,46669
+2024-10-01,Asia Pacific,Services,118975,37140
+2024-10-01,Asia Pacific,Food,106385,26213
+2024-10-01,Latin America,Electronics,145424,48252
+2024-10-01,Latin America,Apparel,106689,46175
+2024-10-01,Latin America,Home,78328,43540
+2024-10-01,Latin America,Services,95909,35740
+2024-10-01,Latin America,Food,113823,14953
+2024-10-01,Middle East,Electronics,120130,18840
+2024-10-01,Middle East,Apparel,142335,14946
+2024-10-01,Middle East,Home,124787,10987
+2024-10-01,Middle East,Services,134110,47391
+2024-10-01,Middle East,Food,133705,19719
+2024-11-01,North America,Electronics,56149,39255
+2024-11-01,North America,Apparel,105968,11901
+2024-11-01,North America,Home,68787,29369
+2024-11-01,North America,Services,141119,15155
+2024-11-01,North America,Food,75121,16017
+2024-11-01,Europe,Electronics,140636,22202
+2024-11-01,Europe,Apparel,125465,11080
+2024-11-01,Europe,Home,52021,21379
+2024-11-01,Europe,Services,50770,32170
+2024-11-01,Europe,Food,59933,38981
+2024-11-01,Asia Pacific,Electronics,62381,17359
+2024-11-01,Asia Pacific,Apparel,106097,33830
+2024-11-01,Asia Pacific,Home,96134,35934
+2024-11-01,Asia Pacific,Services,126861,33164
+2024-11-01,Asia Pacific,Food,60988,44364
+2024-11-01,Latin America,Electronics,142092,18747
+2024-11-01,Latin America,Apparel,127692,21763
+2024-11-01,Latin America,Home,143171,47122
+2024-11-01,Latin America,Services,132754,19058
+2024-11-01,Latin America,Food,148279,27287
+2024-11-01,Middle East,Electronics,77033,34270
+2024-11-01,Middle East,Apparel,135310,49713
+2024-11-01,Middle East,Home,52759,22081
+2024-11-01,Middle East,Services,123355,38309
+2024-11-01,Middle East,Food,125449,45921
+2024-12-01,North America,Electronics,144226,45599
+2024-12-01,North America,Apparel,72896,18649
+2024-12-01,North America,Home,113506,17531
+2024-12-01,North America,Services,137232,33829
+2024-12-01,North America,Food,129504,49970
+2024-12-01,Europe,Electronics,117144,46662
+2024-12-01,Europe,Apparel,100248,42077
+2024-12-01,Europe,Home,103869,39863
+2024-12-01,Europe,Services,79399,29795
+2024-12-01,Europe,Food,117680,10899
+2024-12-01,Asia Pacific,Electronics,116233,30439
+2024-12-01,Asia Pacific,Apparel,89999,38767
+2024-12-01,Asia Pacific,Home,94577,46184
+2024-12-01,Asia Pacific,Services,126778,45257
+2024-12-01,Asia Pacific,Food,56594,16377
+2024-12-01,Latin America,Electronics,113138,27176
+2024-12-01,Latin America,Apparel,76651,11481
+2024-12-01,Latin America,Home,106139,18933
+2024-12-01,Latin America,Services,133953,44213
+2024-12-01,Latin America,Food,107718,45677
+2024-12-01,Middle East,Electronics,55768,35199
+2024-12-01,Middle East,Apparel,121978,19240
+2024-12-01,Middle East,Home,50605,12576
+2024-12-01,Middle East,Services,55740,28441
+2024-12-01,Middle East,Food,147625,43932
